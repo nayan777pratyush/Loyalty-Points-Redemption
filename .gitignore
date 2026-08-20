@@ -1,0 +1,20 @@
+# C++ executables
+*.exe
+
+# Object files
+*.o
+*.obj
+
+# Build directories
+build/
+bin/
+
+# Visual Studio / IDE files
+.vscode/
+.vs/
+
+.history
+
+# OS files
+.DS_Store
+Thumbs.db
