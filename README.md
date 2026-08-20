@@ -1,4 +1,3 @@
-````markdown
 # Assignment 6 — Loyalty Points Redemption
 
 A C++11 implementation of a loyalty-points wallet with expiry-aware
